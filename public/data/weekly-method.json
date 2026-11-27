@@ -92,22 +92,34 @@
       "Talamantes",
       "Malón",
       "Vierlas"
+    ],
+    "noListingsOn27112026": [
+      "Pradilla de Ebro",
+      "Alborge",
+      "Cinco Olivas",
+      "Monegrillo",
+      "La Zaida",
+      "Agón",
+      "Alberite de San Juan",
+      "Albeta",
+      "Fréscano",
+      "Pozuelo de Aragón",
+      "Talamantes",
+      "Malón",
+      "Vierlas"
     ]
   },
   "lastRun": {
-    "date": "20/11/2026",
-    "bopzFrom": "07/11/2026",
-    "bopzTo": "20/11/2026",
-    "bopzNumbers": "257-268",
-    "bonNumbers": "223-232",
-    "borNumbers": "216-223",
-    "idealistaListings": 913,
-    "idealistaMaxListingId": 113117036,
-    "mergedExternalCommits": [
-      "d826c58 (ChatGPT, 13/11/2026 07:07 UTC; solo metadata, no adoptada)",
-      "7510408 (ChatGPT, 20/11/2026 07:08 UTC; solo metadata, no adoptada)"
-    ],
-    "note": "El 13/11/2026 no hubo revisión con este método; esta revisión cubre dos semanas."
+    "date": "27/11/2026",
+    "bopzFrom": "21/11/2026",
+    "bopzTo": "27/11/2026",
+    "bopzNumbers": "269-274",
+    "bonNumbers": "233-237",
+    "borNumbers": "224-230",
+    "idealistaListings": 914,
+    "idealistaMaxListingId": 113182045,
+    "mergedExternalCommits": [],
+    "note": "Sin commits de la acción programada de ChatGPT entre el 20/11 y el 27/11/2026."
   },
   "concurrentWriters": [
     {
