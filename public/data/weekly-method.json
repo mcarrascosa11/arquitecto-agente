@@ -107,19 +107,34 @@
       "Talamantes",
       "Malón",
       "Vierlas"
+    ],
+    "noListingsOn04122026": [
+      "Pradilla de Ebro",
+      "Alborge",
+      "Cinco Olivas",
+      "Monegrillo",
+      "La Zaida",
+      "Agón",
+      "Alberite de San Juan",
+      "Albeta",
+      "Fréscano",
+      "Pozuelo de Aragón",
+      "Talamantes",
+      "Malón",
+      "Vierlas"
     ]
   },
   "lastRun": {
-    "date": "27/11/2026",
-    "bopzFrom": "21/11/2026",
-    "bopzTo": "27/11/2026",
-    "bopzNumbers": "269-274",
-    "bonNumbers": "233-237",
-    "borNumbers": "224-230",
-    "idealistaListings": 914,
-    "idealistaMaxListingId": 113182045,
+    "date": "04/12/2026",
+    "bopzFrom": "28/11/2026",
+    "bopzTo": "04/12/2026",
+    "bopzNumbers": "275-280",
+    "bonNumbers": "238-243",
+    "borNumbers": "231-235",
+    "idealistaListings": 911,
+    "idealistaMaxListingId": 113234180,
     "mergedExternalCommits": [],
-    "note": "Sin commits de la acción programada de ChatGPT entre el 20/11 y el 27/11/2026."
+    "note": "Sin commits de la acción programada de ChatGPT entre el 27/11 y el 04/12/2026. Idealista bloqueó el navegador integrado con una verificación anti-bots; el barrido se hizo desde el Chrome de Marcos (Claude in Chrome)."
   },
   "concurrentWriters": [
     {
